@@ -2,10 +2,10 @@
   "name": "fanout",
   "version": "0.1.0",
   "private": true,
-  "description": "Fanout — Gmail-native personalized bulk sender (Chrome extension, MV3)",
+  "description": "Fanout \u2014 Gmail-native personalized bulk sender (Chrome extension, MV3)",
   "scripts": {
-    "build": "pnpm --filter @fanout/extension build",
-    "dev": "pnpm --filter @fanout/extension dev",
+    "build": "node init && pnpm --filter @fanout/extension build",
+    "dev": "node init && pnpm --filter @fanout/extension dev",
     "typecheck": "pnpm -r typecheck",
     "test": "pnpm -r test",
     "lint": "pnpm -r lint"
